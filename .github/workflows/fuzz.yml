@@ -27,4 +27,4 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - name: Run fuzzer
-        uses: tree-sitter/fuzz-action@6a1dcff00aefd038ba418bd63732a9add4901266
+        uses: tree-sitter/fuzz-action@2a1e132979dc646ca4ff86df13e96ff91fc9338b
